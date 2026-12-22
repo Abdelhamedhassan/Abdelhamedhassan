@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Abdelhamid%20Hassan&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=Backend%20Engineer%20%E2%80%A2%20System%20Architect%20%E2%80%A2%20MLOps&descAlignY=58&descSize=16" width="100%" alt="Abdelhamid Hassan" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Abdelhamid%20Hassan&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=Software%20Engineer&descAlignY=58&descSize=16" width="100%" alt="Abdelhamid Hassan" />
 
 <a href="https://github.com/Abdelhamedhassan">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=36BCF7&center=true&vCenter=true&width=600&lines=Building+scalable+SaaS+backends+with+NestJS;Designing+clean+APIs+and+fast+databases;Data+pipelines+with+PySpark%2C+HDFS+and+Docker" alt="Typing intro" />
@@ -17,7 +17,7 @@
 
 ## 👋 Hi, I'm Abdelhamid
 
-I'm a backend engineer, system architect and MLOps enthusiast, deeply curious about technology and dedicated to mastering the art of software engineering. My work revolves around scalable enterprise applications, clean SaaS architectures and data lake infrastructure.
+I'm a software engineer with a passion for backend systems, system architecture and MLOps. I'm deeply curious about technology and always working to sharpen my craft. My work revolves around scalable enterprise applications, clean SaaS architectures and data lake infrastructure.
 
 ## 🚀 About Me
 
@@ -51,15 +51,15 @@ I'm a backend engineer, system architect and MLOps enthusiast, deeply curious ab
   <img src="metrics/overview.svg" alt="Overview: activity, community, repositories and contribution calendar" />
 </p>
 
-<table>
-  <tr>
-    <td valign="top" width="50%"><img src="metrics/languages.svg" alt="Most used languages" /></td>
-    <td valign="top" width="50%"><img src="metrics/collaborations.svg" alt="Repositories I contributed to" /></td>
-  </tr>
-  <tr>
-    <td colspan="2"><img src="metrics/achievements.svg" alt="GitHub achievements" width="100%" /></td>
-  </tr>
-</table>
+<p align="center">
+  <img src="metrics/languages.svg" alt="Most used languages" />
+</p>
+
+### 🏆 Achievements
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Abdelhamedhassan&theme=onedark&no-frame=true&no-bg=true&margin-w=6&column=-1" alt="GitHub trophies" />
+</p>
 
 ## 🏁 Projects & Achievements
 
