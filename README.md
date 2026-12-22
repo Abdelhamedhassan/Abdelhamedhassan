@@ -58,7 +58,7 @@ I'm a software engineer with a passion for backend systems, system architecture 
 ### 🏆 Achievements
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Abdelhamedhassan&theme=onedark&no-frame=true&no-bg=true&margin-w=6&column=-1" alt="GitHub trophies" />
+  <img src="metrics/trophies.svg" alt="GitHub trophies" />
 </p>
 
 ## 🏁 Projects & Achievements
