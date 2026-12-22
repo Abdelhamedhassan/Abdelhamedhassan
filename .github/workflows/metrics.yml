@@ -1,8 +1,8 @@
 name: Profile metrics
 
 # Builds the SVG cards shown on the profile README.
-# Needs a classic personal access token saved as the METRICS_TOKEN secret,
-# with the "repo" and "read:org" scopes so private and organization repos are counted.
+# METRICS_TOKEN provides full private/organization coverage; without it, the
+# workflow uses the repository-scoped token and may only include accessible data.
 
 on:
   schedule:
@@ -25,7 +25,7 @@ jobs:
         uses: lowlighter/metrics@latest
         with:
           filename: metrics/overview.svg
-          token: ${{ secrets.METRICS_TOKEN }}
+          token: ${{ secrets.METRICS_TOKEN || github.token }}
           committer_token: ${{ secrets.GITHUB_TOKEN }}
           user: Abdelhamedhassan
           template: classic
@@ -46,7 +46,7 @@ jobs:
         uses: lowlighter/metrics@latest
         with:
           filename: metrics/languages.svg
-          token: ${{ secrets.METRICS_TOKEN }}
+          token: ${{ secrets.METRICS_TOKEN || github.token }}
           committer_token: ${{ secrets.GITHUB_TOKEN }}
           user: Abdelhamedhassan
           template: classic
@@ -66,7 +66,7 @@ jobs:
         uses: lowlighter/metrics@latest
         with:
           filename: metrics/collaborations.svg
-          token: ${{ secrets.METRICS_TOKEN }}
+          token: ${{ secrets.METRICS_TOKEN || github.token }}
           committer_token: ${{ secrets.GITHUB_TOKEN }}
           user: Abdelhamedhassan
           template: classic
@@ -82,7 +82,7 @@ jobs:
         uses: lowlighter/metrics@latest
         with:
           filename: metrics/lines.svg
-          token: ${{ secrets.METRICS_TOKEN }}
+          token: ${{ secrets.METRICS_TOKEN || github.token }}
           committer_token: ${{ secrets.GITHUB_TOKEN }}
           user: Abdelhamedhassan
           template: classic
@@ -97,7 +97,7 @@ jobs:
         uses: lowlighter/metrics@latest
         with:
           filename: metrics/achievements.svg
-          token: ${{ secrets.METRICS_TOKEN }}
+          token: ${{ secrets.METRICS_TOKEN || github.token }}
           committer_token: ${{ secrets.GITHUB_TOKEN }}
           user: Abdelhamedhassan
           template: classic
