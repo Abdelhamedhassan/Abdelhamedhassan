@@ -77,21 +77,6 @@ jobs:
           plugin_notable_repositories: yes
           plugin_notable_indepth: yes
 
-      # Lines of code added and removed, per repository and over time
-      - name: Code activity
-        uses: lowlighter/metrics@latest
-        with:
-          filename: metrics/lines.svg
-          token: ${{ secrets.METRICS_TOKEN || github.token }}
-          committer_token: ${{ secrets.GITHUB_TOKEN }}
-          user: Abdelhamedhassan
-          template: classic
-          base: ""
-          repositories_affiliations: owner, collaborator, organization_member
-          plugin_lines: yes
-          plugin_lines_sections: repositories, history
-          plugin_lines_repositories_limit: 5
-
       # GitHub achievements
       - name: Achievements
         uses: lowlighter/metrics@latest

@@ -57,8 +57,7 @@ I'm a backend engineer, system architect and MLOps enthusiast, deeply curious ab
     <td valign="top" width="50%"><img src="metrics/collaborations.svg" alt="Repositories I contributed to" /></td>
   </tr>
   <tr>
-    <td valign="top" width="50%"><img src="metrics/lines.svg" alt="Lines of code changed" /></td>
-    <td valign="top" width="50%"><img src="metrics/achievements.svg" alt="GitHub achievements" /></td>
+    <td colspan="2"><img src="metrics/achievements.svg" alt="GitHub achievements" width="100%" /></td>
   </tr>
 </table>
 
