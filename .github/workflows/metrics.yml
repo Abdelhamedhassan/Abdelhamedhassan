@@ -8,6 +8,11 @@ on:
   schedule:
     - cron: "0 3 * * *" # every day at 03:00 UTC
   workflow_dispatch: # run it by hand from the Actions tab
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/metrics.yml
+      - .github/scripts/**
 
 permissions:
   contents: write
@@ -60,3 +65,35 @@ jobs:
           plugin_languages_details: bytes-size, percentage
           plugin_languages_limit: 8
           plugin_languages_threshold: 2%
+
+  # Trophy card built from GitHub's API by .github/scripts/trophies.py (no outside service)
+  trophies:
+    needs: metrics
+    if: ${{ always() }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Render trophies
+        env:
+          GH_TOKEN: ${{ secrets.METRICS_TOKEN || github.token }}
+          GH_LOGIN: Abdelhamedhassan
+          OUT_FILE: metrics/trophies.svg
+        run: python .github/scripts/trophies.py
+      - name: Commit trophies
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add metrics/trophies.svg
+          if git diff --cached --quiet; then
+            echo "Trophies unchanged"
+            exit 0
+          fi
+          git commit -m "Update metrics/trophies.svg - [Skip GitHub Action]"
+          for attempt in 1 2 3; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep 5
+          done
+          exit 1
