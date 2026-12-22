@@ -25,7 +25,7 @@ jobs:
   metrics:
     runs-on: ubuntu-latest
     steps:
-      # Overview: header, activity, community, repositories (owned + collaborator + org), lines changed, contribution calendar
+      # Overview: header, activity, community, repositories (owned + collaborator + org), contribution calendar
       - name: Overview
         uses: lowlighter/metrics@latest
         with:
@@ -41,8 +41,6 @@ jobs:
           repositories_forks: no
           repositories_affiliations: owner, collaborator, organization_member
           commits_authoring: Abdelhamedhassan
-          plugin_lines: yes
-          plugin_lines_sections: base
           plugin_isocalendar: yes
           plugin_isocalendar_duration: full-year
 
