@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="642" height="314" viewBox="0 0 642 314" role="img" aria-label="GitHub trophies for Abdelhamedhassan">
+  <defs><linearGradient id="gS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFD700"/><stop offset="1" stop-color="#B8860B"/></linearGradient><linearGradient id="gA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9CC9FF"/><stop offset="1" stop-color="#3B82F6"/></linearGradient><linearGradient id="gB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E3A869"/><stop offset="1" stop-color="#A0522D"/></linearGradient><linearGradient id="gC" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C9D1D9"/><stop offset="1" stop-color="#6E7681"/></linearGradient><linearGradient id="g?" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#484F58"/><stop offset="1" stop-color="#30363D"/></linearGradient></defs>
+  <style>
+    text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .rank { font-size: 13px; font-weight: 800; }
+    .title { font-size: 12px; font-weight: 700; }
+    .value { font-size: 16px; font-weight: 700; fill: #e6edf3; }
+    .label { font-size: 11px; fill: #8b949e; }
+  </style>
+  <g transform="translate(0,0)">
+    <rect width="150" height="150" rx="12" fill="#161b22" stroke="#30363d"/>
+    <g transform="translate(48,18)">
+      <path d="M8 4h38v14c0 12-8 21-19 21S8 30 8 18z" fill="url(#gA)" stroke="#3B82F6" stroke-width="1.5"/>
+      <path d="M8 8H1c0 9 4 14 10 15M46 8h7c0 9-4 14-10 15" fill="none" stroke="#3B82F6" stroke-width="2.5"/>
+      <rect x="23" y="39" width="8" height="7" fill="#3B82F6"/>
+      <rect x="15" y="46" width="24" height="5" rx="1.5" fill="#9CC9FF" stroke="#3B82F6"/>
+      <text x="27" y="23" text-anchor="middle" class="rank" fill="#0d1117">A</text>
+    </g>
+    <text x="75" y="92" text-anchor="middle" class="title" fill="#9CC9FF">High Committer</text>
+    <text x="75" y="113" text-anchor="middle" class="value">197</text>
+    <text x="75" y="132" text-anchor="middle" class="label">Commits</text>
+  </g>
+  <g transform="translate(164,0)">
+    <rect width="150" height="150" rx="12" fill="#161b22" stroke="#30363d"/>
+    <g transform="translate(48,18)">
+      <path d="M8 4h38v14c0 12-8 21-19 21S8 30 8 18z" fill="url(#gB)" stroke="#A0522D" stroke-width="1.5"/>
+      <path d="M8 8H1c0 9 4 14 10 15M46 8h7c0 9-4 14-10 15" fill="none" stroke="#A0522D" stroke-width="2.5"/>
+      <rect x="23" y="39" width="8" height="7" fill="#A0522D"/>
+      <rect x="15" y="46" width="24" height="5" rx="1.5" fill="#E3A869" stroke="#A0522D"/>
+      <text x="27" y="23" text-anchor="middle" class="rank" fill="#0d1117">B</text>
+    </g>
+    <text x="75" y="92" text-anchor="middle" class="title" fill="#E3A869">Middle Puller</text>
+    <text x="75" y="113" text-anchor="middle" class="value">11</text>
+    <text x="75" y="132" text-anchor="middle" class="label">Pull Requests</text>
+  </g>
+  <g transform="translate(328,0)">
+    <rect width="150" height="150" rx="12" fill="#161b22" stroke="#30363d"/>
+    <g transform="translate(48,18)">
+      <path d="M8 4h38v14c0 12-8 21-19 21S8 30 8 18z" fill="url(#gC)" stroke="#6E7681" stroke-width="1.5"/>
+      <path d="M8 8H1c0 9 4 14 10 15M46 8h7c0 9-4 14-10 15" fill="none" stroke="#6E7681" stroke-width="2.5"/>
+      <rect x="23" y="39" width="8" height="7" fill="#6E7681"/>
+      <rect x="15" y="46" width="24" height="5" rx="1.5" fill="#C9D1D9" stroke="#6E7681"/>
+      <text x="27" y="23" text-anchor="middle" class="rank" fill="#0d1117">C</text>
+    </g>
+    <text x="75" y="92" text-anchor="middle" class="title" fill="#C9D1D9">First Review</text>
+    <text x="75" y="113" text-anchor="middle" class="value">1</text>
+    <text x="75" y="132" text-anchor="middle" class="label">Reviews</text>
+  </g>
+  <g transform="translate(492,0)">
+    <rect width="150" height="150" rx="12" fill="#161b22" stroke="#30363d"/>
+    <g transform="translate(48,18)">
+      <path d="M8 4h38v14c0 12-8 21-19 21S8 30 8 18z" fill="url(#g?)" stroke="#30363D" stroke-width="1.5"/>
+      <path d="M8 8H1c0 9 4 14 10 15M46 8h7c0 9-4 14-10 15" fill="none" stroke="#30363D" stroke-width="2.5"/>
+      <rect x="23" y="39" width="8" height="7" fill="#30363D"/>
+      <rect x="15" y="46" width="24" height="5" rx="1.5" fill="#484F58" stroke="#30363D"/>
+      <text x="27" y="23" text-anchor="middle" class="rank" fill="#0d1117">?</text>
+    </g>
+    <text x="75" y="92" text-anchor="middle" class="title" fill="#484F58">Unknown</text>
+    <text x="75" y="113" text-anchor="middle" class="value">0</text>
+    <text x="75" y="132" text-anchor="middle" class="label">Issues</text>
+  </g>
+  <g transform="translate(0,164)">
+    <rect width="150" height="150" rx="12" fill="#161b22" stroke="#30363d"/>
+    <g transform="translate(48,18)">
+      <path d="M8 4h38v14c0 12-8 21-19 21S8 30 8 18z" fill="url(#gA)" stroke="#3B82F6" stroke-width="1.5"/>
+      <path d="M8 8H1c0 9 4 14 10 15M46 8h7c0 9-4 14-10 15" fill="none" stroke="#3B82F6" stroke-width="2.5"/>
+      <rect x="23" y="39" width="8" height="7" fill="#3B82F6"/>
+      <rect x="15" y="46" width="24" height="5" rx="1.5" fill="#9CC9FF" stroke="#3B82F6"/>
+      <text x="27" y="23" text-anchor="middle" class="rank" fill="#0d1117">AA</text>
+    </g>
+    <text x="75" y="92" text-anchor="middle" class="title" fill="#9CC9FF">Hyper Repo Creator</text>
+    <text x="75" y="113" text-anchor="middle" class="value">27</text>
+    <text x="75" y="132" text-anchor="middle" class="label">Repositories</text>
+  </g>
+  <g transform="translate(164,164)">
+    <rect width="150" height="150" rx="12" fill="#161b22" stroke="#30363d"/>
+    <g transform="translate(48,18)">
+      <path d="M8 4h38v14c0 12-8 21-19 21S8 30 8 18z" fill="url(#g?)" stroke="#30363D" stroke-width="1.5"/>
+      <path d="M8 8H1c0 9 4 14 10 15M46 8h7c0 9-4 14-10 15" fill="none" stroke="#30363D" stroke-width="2.5"/>
+      <rect x="23" y="39" width="8" height="7" fill="#30363D"/>
+      <rect x="15" y="46" width="24" height="5" rx="1.5" fill="#484F58" stroke="#30363D"/>
+      <text x="27" y="23" text-anchor="middle" class="rank" fill="#0d1117">?</text>
+    </g>
+    <text x="75" y="92" text-anchor="middle" class="title" fill="#484F58">Unknown</text>
+    <text x="75" y="113" text-anchor="middle" class="value">0</text>
+    <text x="75" y="132" text-anchor="middle" class="label">Stars</text>
+  </g>
+  <g transform="translate(328,164)">
+    <rect width="150" height="150" rx="12" fill="#161b22" stroke="#30363d"/>
+    <g transform="translate(48,18)">
+      <path d="M8 4h38v14c0 12-8 21-19 21S8 30 8 18z" fill="url(#gC)" stroke="#6E7681" stroke-width="1.5"/>
+      <path d="M8 8H1c0 9 4 14 10 15M46 8h7c0 9-4 14-10 15" fill="none" stroke="#6E7681" stroke-width="2.5"/>
+      <rect x="23" y="39" width="8" height="7" fill="#6E7681"/>
+      <rect x="15" y="46" width="24" height="5" rx="1.5" fill="#C9D1D9" stroke="#6E7681"/>
+      <text x="27" y="23" text-anchor="middle" class="rank" fill="#0d1117">C</text>
+    </g>
+    <text x="75" y="92" text-anchor="middle" class="title" fill="#C9D1D9">First Friend</text>
+    <text x="75" y="113" text-anchor="middle" class="value">4</text>
+    <text x="75" y="132" text-anchor="middle" class="label">Followers</text>
+  </g>
+  <g transform="translate(492,164)">
+    <rect width="150" height="150" rx="12" fill="#161b22" stroke="#30363d"/>
+    <g transform="translate(48,18)">
+      <path d="M8 4h38v14c0 12-8 21-19 21S8 30 8 18z" fill="url(#gA)" stroke="#3B82F6" stroke-width="1.5"/>
+      <path d="M8 8H1c0 9 4 14 10 15M46 8h7c0 9-4 14-10 15" fill="none" stroke="#3B82F6" stroke-width="2.5"/>
+      <rect x="23" y="39" width="8" height="7" fill="#3B82F6"/>
+      <rect x="15" y="46" width="24" height="5" rx="1.5" fill="#9CC9FF" stroke="#3B82F6"/>
+      <text x="27" y="23" text-anchor="middle" class="rank" fill="#0d1117" style="font-size:10px">AAA</text>
+    </g>
+    <text x="75" y="92" text-anchor="middle" class="title" fill="#9CC9FF">Expert Dev</text>
+    <text x="75" y="113" text-anchor="middle" class="value">8 yrs</text>
+    <text x="75" y="132" text-anchor="middle" class="label">Experience</text>
+  </g>
+</svg>
