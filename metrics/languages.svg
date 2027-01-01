@@ -21,9 +21,9 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="314.4793175692482" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="314.4793175692482" y="0" width="80.5508587369105" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="395.0301763061587" y="0" width="64.96982369384128" height="8" fill="#00B4AB"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="297.262417674444" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="297.262417674444" y="0" width="86.15583652430021" height="8" fill="#00B4AB"/>
+                    <rect mask="url(#languages-bar)" x="383.41825419874425" y="0" width="76.58174580125576" height="8" fill="#f1e05a"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -35,24 +35,10 @@
                                 TypeScript
                             </div>
                             <small>
-                                <div>20.8 MB</div>
-                                <div>68.37%</div>
+                                <div>20.9 MB</div>
+                                <div>64.62%</div>
                             </small>
                         </div>
-                        <div class="field language details">
-                            <div class="field">
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#00B4AB" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
-                                </svg>
-                                Dart
-                            </div>
-                            <small>
-                                <div>4.31 MB</div>
-                                <div>14.12%</div>
-                            </small>
-                        </div>
-                    </section>
-                    <section>
                         <div class="field language details">
                             <div class="field">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -61,8 +47,22 @@
                                 JavaScript
                             </div>
                             <small>
-                                <div>5.34 MB</div>
-                                <div>17.51%</div>
+                                <div>5.39 MB</div>
+                                <div>16.65%</div>
+                            </small>
+                        </div>
+                    </section>
+                    <section>
+                        <div class="field language details">
+                            <div class="field">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                    <path fill="#00B4AB" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                                </svg>
+                                Dart
+                            </div>
+                            <small>
+                                <div>6.07 MB</div>
+                                <div>18.73%</div>
                             </small>
                         </div>
                     </section>
